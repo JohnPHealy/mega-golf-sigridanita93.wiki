@@ -4,3 +4,6 @@ Therefore, when you win, you are directed to a new scene called "End Scene" with
 Below it, the player will find a butten saying "Quit".
 Now, when the player klick on the button, it only directs to another scene called "No Quitting". 
 This scene does only give the player one option,which is to play again. 
+
+All the images for the game can be found here:
+https://drive.google.com/drive/folders/13p2UlKCQZWr4e2DRNtNPBeoQsAdGBXFk?usp=sharing
